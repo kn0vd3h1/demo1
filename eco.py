@@ -4,6 +4,7 @@ Proprietary Software - See LICENSE.txt for terms.
 
 """
 
+print("DataSurface Model Loading...")
 import os
 import json
 import urllib.request
